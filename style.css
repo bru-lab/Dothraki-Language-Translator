@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Unicase:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url('img/background.png');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    font-family: 'Cinzel Decorative', sans-serif;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title{
+    margin-top: 2em;
+    font-size: 69px;
+    text-align: center;
+    color: #ffffff;
+}
+
+#input-text{
+    font-size: 40px;
+    margin-top: 20vh;
+    width: 80vw;
+    height: 10vh;
+}
+
+textarea{
+    font-size: 40px;
+    margin-top: 5vh;
+    width: 80vw;
+    height: 10vh;
+    font-family: 'Cinzel Decorative', sans-serif;
+}
+
+button{
+    margin-top: 5em;
+    margin-left: 50vh;
+    display:block;
+    width: 30vw;
+    height: 5vh;
+    font-family: 'Cormorant Unicase', sans-serif;
+    font-size: 20px;
+    
+}
+
+
+
+
+
